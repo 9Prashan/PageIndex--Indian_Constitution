@@ -1,0 +1,8 @@
+# Streamlit Cloud deployment configuration
+# Docs: https://docs.streamlit.io/deploy/streamlit-community-cloud
+
+[app]
+entry_point = "app.py"
+
+[python]
+version = "3.11"
