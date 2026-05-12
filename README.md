@@ -1,4 +1,4 @@
-# ⚖️ Bharat Samvidhan — Indian Constitution AI Assistant
+# ⚖️ Bharatiya Samvidhan — Indian Constitution AI Assistant
 
 > Vectorless PageIndex RAG · Google Gemini (Free Tier) · Streamlit · No Vector DB
 
