@@ -7,7 +7,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.57-FF4B4B)](https://streamlit.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A production-ready RAG application that lets you query all **402 pages** of the Constitution of India using natural language. Every answer is grounded in exact page citations. Runs entirely on **free-tier APIs** — no vector database, no embeddings, no paid infrastructure.
+A production-ready RAG application that lets you query all **402 page** of the Constitution of India using natural language. Every answer is grounded in exact page citations. Runs entirely on **free-tier APIs** — no vector database, no embeddings, no paid infrastructure.
 
 ---
 
